@@ -10,6 +10,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
 
   <style>
     :root {
@@ -75,6 +76,7 @@
 
     /* ================= CUSTOM CURSOR (DIAMOND + RIPPLE) ================= */
     @media (pointer: fine) {
+
       body,
       a,
       button {
@@ -107,7 +109,7 @@
         z-index: 10001;
         will-change: transform;
         transition: width 0.22s ease, height 0.22s ease, border-color 0.22s ease,
-                    background 0.22s ease, border-radius 0.22s ease;
+          background 0.22s ease, border-radius 0.22s ease;
       }
 
       .cursor-diamond.active {
@@ -144,6 +146,7 @@
     }
 
     @media (pointer: coarse) {
+
       .cursor-dot,
       .cursor-diamond {
         display: none;
@@ -365,8 +368,16 @@
     }
 
     @keyframes blink {
-      0%, 50% { opacity: 1; }
-      51%, 100% { opacity: 0; }
+
+      0%,
+      50% {
+        opacity: 1;
+      }
+
+      51%,
+      100% {
+        opacity: 0;
+      }
     }
 
     .hero-bio {
@@ -804,10 +815,25 @@
       transition: transform 0.25s ease;
     }
 
-    .chapter-card:nth-child(1) { top: 100px; z-index: 1; }
-    .chapter-card:nth-child(2) { top: 120px; z-index: 2; }
-    .chapter-card:nth-child(3) { top: 140px; z-index: 3; }
-    .chapter-card:nth-child(4) { top: 160px; z-index: 4; }
+    .chapter-card:nth-child(1) {
+      top: 100px;
+      z-index: 1;
+    }
+
+    .chapter-card:nth-child(2) {
+      top: 120px;
+      z-index: 2;
+    }
+
+    .chapter-card:nth-child(3) {
+      top: 140px;
+      z-index: 3;
+    }
+
+    .chapter-card:nth-child(4) {
+      top: 160px;
+      z-index: 4;
+    }
 
     .chapter-top {
       display: flex;
@@ -959,6 +985,7 @@
 
     /* ================= RESPONSIVE ================= */
     @media (max-width: 860px) {
+
       .hero-grid,
       .about-grid,
       .contact-grid {
@@ -1003,7 +1030,11 @@
   <!-- NAVBAR -->
   <nav>
     <div class="container nav-inner">
-      <a href="#home" class="brand">PRAVEEN</a>
+      <a href="#home" class="brand" style="display: inline-flex; align-items: center; gap: 0.55rem;">
+        <img src="logo.svg" alt="PR logo" style="width: 30px; height: 30px; border-radius: 7px;" />
+        <span>PRAVEEN</span>
+      </a>
+
       <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
